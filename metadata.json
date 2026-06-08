@@ -1,0 +1,6 @@
+{
+  "name": "Sales Visit Tracker",
+  "description": "Catat kunjungan, riwayat pembelian, dan orderan sales secara real-time",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
